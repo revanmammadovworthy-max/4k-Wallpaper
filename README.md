@@ -15,7 +15,8 @@ dependencies:
   path_provider: ^2.1.2
 
 flutter:
-  uses-material-design: trueimport 'dart:io';
+  uses-material-design: true
+import 'dart:io';
 import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
@@ -220,7 +221,8 @@ class _HomePageState extends State<HomePage> {
       ),
     );
   }
-}<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+}
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.wallpaper_app">
 
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -254,7 +256,8 @@ class _HomePageState extends State<HomePage> {
             android:name="flutterEmbedding"
             android:value="2"/>
     </application>
-</manifest>name: Build APK
+</manifest>
+name: Build APK
 on: [push]
 jobs:
   build:
